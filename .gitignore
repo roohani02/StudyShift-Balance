@@ -1,0 +1,43 @@
+# Java and Spring Boot build files
+target/
+*.class
+*.jar
+*.jar.original
+
+# Vue.js dependencies and build files
+node_modules/
+dist/
+dist-ssr/
+
+# Local H2 database
+data/
+*.mv.db
+*.trace.db
+*.lock.db
+
+# Eclipse configuration
+.settings/
+.project
+.classpath
+.metadata/
+.sts4-cache/
+
+# Visual Studio Code configuration
+.vscode/
+
+# IntelliJ configuration
+.idea/
+*.iml
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
